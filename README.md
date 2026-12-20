@@ -1,8 +1,8 @@
 # 2027 化工校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的化工方向的校招岗位，共 104 个，每天自动更新。
+最近 30 天企业官网新发布的化工方向的校招岗位，共 99 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_chemical_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,8 +50,8 @@
 
 ## 目录
 
-- [化工工程师](#化工工程师)（73）
-- [实验室技术员](#实验室技术员)（20）
+- [化工工程师](#化工工程师)（70）
+- [实验室技术员](#实验室技术员)（18）
 - [涂料研发](#涂料研发)（3）
 - [食品/饮料研发](#食品饮料研发)（1）
 - [其他](#其他)（7）
@@ -130,9 +130,6 @@
 | 江西新菲新材料 | 电镀开发工程师 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163468.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 江西新菲新材料 | 材料/工艺开发工程师 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163465.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 江西华创新材 | 研发工程师 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162695.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 浙江新和成 | 博士研究员-精馏方向（2027）(J12036) | 绍兴 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161475.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中冶建筑研究总院 | 材料研发工程师-2027校招 | 天津 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161046.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中冶建筑研究总院 | 材料研发工程师-2027校招 | 天津 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160296.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 实验室技术员
 
@@ -156,8 +153,6 @@
 | 中核江西矿业 | 中核江西矿业-化验分析岗(J31617) | 赣州、衢州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178914.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98) |
 | 湖北绿色家园 | 技术分析(J10023) | 仙桃 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169832.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98) |
 | 安捷利美维 | 化验-助理现场工程师 | 广州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165852.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98) |
-| 嘉庚创新实验室 | 分析测试助理工程师 | 厦门 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161981.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98) |
-| 中国有研 | 仪器化学检验员 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159579.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98) |
 
 ## 涂料研发
 
