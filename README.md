@@ -1,8 +1,8 @@
 # 2027 化工校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的化工方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **83** 个，每天自动更新。
+最近 30 天企业官网新发布的化工方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **77** 个，每天自动更新。
 
-最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-25**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>83</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/chemicals.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_chemical_campus">锦鲤求职 · 化工校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>77</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/chemicals.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_chemical_campus">锦鲤求职 · 化工校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/chemicals.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_chemical_campus">
@@ -30,10 +30,8 @@
 
 ## 目录
 
-- [化工工程师](#化工工程师)（57）
+- [化工工程师](#化工工程师)（54）
 - [实验室技术员](#实验室技术员)（20）
-- [涂料研发](#涂料研发)（2）
-- [食品/饮料研发](#食品饮料研发)（1）
 - [其他](#其他)（3）
 
 ## 化工工程师
@@ -94,9 +92,6 @@
 | **五矿新能源材料** | **[研发工程师](https://jinliqiuzhi.com/jobs/1173842.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 长沙 | 2026-11-26 | — |
 | **自贡硬质合金** | **[材料研发工程师(003239)](https://jinliqiuzhi.com/jobs/1175680.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 自贡、成都 | 2026-11-26 | — |
 | **金建工程设计** | **[选矿设计师](https://jinliqiuzhi.com/jobs/1175303.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 烟台 | 2026-11-26 | — |
-| **恒瑞医药** | **[合成生产技术员](https://jinliqiuzhi.com/jobs/1172405.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 成都 | 2026-11-25 | — |
-| **北京航天新立科技** | **[橡胶研发工程师](https://jinliqiuzhi.com/jobs/1172457.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-25 | — |
-| ↳ | **[橡胶研发工程师](https://jinliqiuzhi.com/jobs/1171943.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-25 | — |
 
 ## 实验室技术员
 
@@ -122,19 +117,6 @@
 | **SGS中国** | **[石化服务部采样组化验员](https://jinliqiuzhi.com/jobs/1178324.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98)** | 揭阳 | 2026-11-27 | — |
 | **中核江西矿业** | **[中核江西矿业-化验分析岗(J31617)](https://jinliqiuzhi.com/jobs/1178922.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98)** | 赣州、衢州 | 2026-11-27 | — |
 | ↳ | **[中核江西矿业-化验分析岗(J31617)](https://jinliqiuzhi.com/jobs/1178914.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98)** | 赣州、衢州 | 2026-11-27 | — |
-
-## 涂料研发
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **北京航天新立科技** | **[镀层研发工程师](https://jinliqiuzhi.com/jobs/1172460.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E6%B6%82%E6%96%99%E7%A0%94%E5%8F%91)** | 北京 | 2026-11-25 | — |
-| ↳ | **[镀层研发工程师](https://jinliqiuzhi.com/jobs/1171946.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E6%B6%82%E6%96%99%E7%A0%94%E5%8F%91)** | 北京 | 2026-11-25 | — |
-
-## 食品/饮料研发
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **伊利** | **[液奶研发部研发项目组产品研发专业经理](https://jinliqiuzhi.com/jobs/1172374.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E9%A3%9F%E5%93%81%2F%E9%A5%AE%E6%96%99%E7%A0%94%E5%8F%91)** | 呼和浩特 | 2026-11-25 | — |
 
 ## 其他
 
