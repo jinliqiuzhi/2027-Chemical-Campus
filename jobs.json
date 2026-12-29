@@ -1,7 +1,118 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
+    {
+      "id": 1227854,
+      "title": "参统大学生（生产、化验）",
+      "company": "桐昆股份",
+      "brand": "桐昆股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/11Wzs83sTzHPmZp6Z3YWOHv.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://hr-zjtkjt.zhiye.com/campus/detail?jobAdId=e9524b9e-2bc4-4702-89da-ddcf26dd097c",
+      "status": "open",
+      "cities": [
+        "阿克苏"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "新疆",
+          "city": "阿克苏"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "化工",
+      "category_l3": "实验室技术员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "化学",
+        "应用化学",
+        "高分子材料与工程",
+        "化学工程与工艺",
+        "制药工程"
+      ],
+      "graduation_requirement": "2027年应届毕业生，全日制本科学历，2027年7月前取得毕业证和学位证，化工相关专业（化学工程与工艺、应用化学、化学、高分子材料、制药工程等相关专业）；",
+      "major_requirement": "化工相关专业（化学工程与工艺、应用化学、化学、高分子材料、制药工程等相关专业）",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础化学分析操作",
+        "常用化验仪器"
+      ],
+      "posted_at": "2026-12-28T02:28:16",
+      "first_seen_at": "2026-12-28T19:49:13.622027",
+      "last_seen_at": "2026-12-28T19:50:07.706919"
+    },
+    {
+      "id": 1227607,
+      "title": "冶金工艺研发",
+      "company": "中核矿业科技集团有限公司",
+      "brand": "中核矿业科技集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233438587989789408",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "化工",
+      "category_l3": "化工工程师",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [],
+      "posted_at": "2026-12-27T16:00:00",
+      "first_seen_at": "2026-12-28T19:21:40.482309",
+      "last_seen_at": "2026-12-28T19:22:16.486117"
+    },
     {
       "id": 1226905,
       "title": "生产管培生（上海-制剂工艺方向）",
@@ -55,7 +166,7 @@
       "skills": [],
       "posted_at": "2026-12-25T16:00:00",
       "first_seen_at": "2026-12-26T19:15:32.682887",
-      "last_seen_at": "2026-12-27T19:11:31.113790"
+      "last_seen_at": "2026-12-28T19:11:15.502735"
     },
     {
       "id": 1225585,
@@ -114,7 +225,7 @@
       ],
       "posted_at": "2026-12-24T09:45:31",
       "first_seen_at": "2026-12-25T19:19:03.737781",
-      "last_seen_at": "2026-12-27T19:19:43.861706"
+      "last_seen_at": "2026-12-28T19:19:08.419286"
     },
     {
       "id": 1225405,
@@ -170,7 +281,7 @@
       ],
       "posted_at": "2026-12-24T09:45:31",
       "first_seen_at": "2026-12-25T19:06:21.662428",
-      "last_seen_at": "2026-12-27T19:08:08.044351"
+      "last_seen_at": "2026-12-28T19:08:18.022101"
     },
     {
       "id": 1222015,
@@ -222,7 +333,7 @@
       ],
       "posted_at": "2026-12-23T00:47:51",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-27T19:26:41.761742"
+      "last_seen_at": "2026-12-28T19:26:57.899257"
     },
     {
       "id": 1221900,
@@ -274,14 +385,14 @@
       ],
       "posted_at": "2026-12-23T00:47:51",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-27T19:23:32.651681"
+      "last_seen_at": "2026-12-28T19:23:44.087372"
     },
     {
       "id": 1219711,
       "title": "研发助理",
       "company": "TCL环保科技",
       "brand": "TCL环保科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/P88d24tQ2SZ1H73VK4fcdqz.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3I0Uns4tPDNCnY3CP4m8DkV.png",
       "company_tags": [
         "listed"
       ],
@@ -329,14 +440,14 @@
       ],
       "posted_at": "2026-12-22T01:09:43",
       "first_seen_at": "2026-12-22T19:05:26.485304",
-      "last_seen_at": "2026-12-27T19:05:23.252773"
+      "last_seen_at": "2026-12-28T19:05:36.655489"
     },
     {
       "id": 1218008,
       "title": "工艺工程师（发泡方向）(J10622)",
       "company": "澳柯玛",
       "brand": "澳柯玛",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4fnbVM48sT5T2sBaqt1d9uZU.png",
       "company_tags": [
         "soe",
         "listed"
@@ -392,7 +503,7 @@
       ],
       "posted_at": "2026-12-21T09:23:23",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-27T19:37:09.046413"
+      "last_seen_at": "2026-12-28T20:05:13.164560"
     },
     {
       "id": 1217700,
@@ -450,7 +561,7 @@
       ],
       "posted_at": "2026-12-21T09:00:00",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-27T19:23:32.651681"
+      "last_seen_at": "2026-12-28T19:23:44.087372"
     },
     {
       "id": 1217864,
@@ -509,7 +620,7 @@
       ],
       "posted_at": "2026-12-21T07:42:59",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-27T19:29:11.565097"
+      "last_seen_at": "2026-12-28T19:29:32.070750"
     },
     {
       "id": 1217740,
@@ -567,7 +678,7 @@
       ],
       "posted_at": "2026-12-21T07:32:20",
       "first_seen_at": "2026-12-21T19:23:23.558929",
-      "last_seen_at": "2026-12-27T19:25:14.726047"
+      "last_seen_at": "2026-12-28T19:25:24.476159"
     },
     {
       "id": 1217333,
@@ -628,7 +739,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:54.699306",
-      "last_seen_at": "2026-12-27T19:08:56.084738"
+      "last_seen_at": "2026-12-28T19:09:10.995191"
     },
     {
       "id": 1216592,
@@ -684,14 +795,14 @@
       ],
       "posted_at": "2026-12-18T09:02:11",
       "first_seen_at": "2026-12-18T21:28:42.841111",
-      "last_seen_at": "2026-12-27T21:29:02.542117"
+      "last_seen_at": "2026-12-28T21:41:02.476128"
     },
     {
       "id": 1216531,
       "title": "油气工艺工程师",
       "company": "豪迈科技",
       "brand": "豪迈科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f6T9H24cygi1FIEXY2UGMzI.png",
       "company_tags": [
         "listed"
       ],
@@ -740,7 +851,7 @@
       ],
       "posted_at": "2026-12-18T09:02:11",
       "first_seen_at": "2026-12-18T21:22:36.918031",
-      "last_seen_at": "2026-12-27T21:12:22.473263"
+      "last_seen_at": "2026-12-28T21:32:23.431289"
     },
     {
       "id": 1215333,
@@ -807,7 +918,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1214045,
@@ -861,7 +972,7 @@
       ],
       "posted_at": "2026-12-17T06:31:57",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1213164,
@@ -911,7 +1022,7 @@
       ],
       "posted_at": "2026-12-17T03:01:11",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-27T19:08:08.044351"
+      "last_seen_at": "2026-12-28T19:08:18.022101"
     },
     {
       "id": 1213173,
@@ -957,7 +1068,7 @@
       ],
       "posted_at": "2026-12-17T00:36:53",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-27T19:08:08.044351"
+      "last_seen_at": "2026-12-28T19:08:18.022101"
     },
     {
       "id": 1213430,
@@ -1013,7 +1124,7 @@
       "skills": [],
       "posted_at": "2026-12-16T22:50:23.857000",
       "first_seen_at": "2026-12-17T19:16:10.024398",
-      "last_seen_at": "2026-12-27T19:22:57.596254"
+      "last_seen_at": "2026-12-28T19:22:27.911712"
     },
     {
       "id": 1211267,
@@ -1066,7 +1177,7 @@
       ],
       "posted_at": "2026-12-16T07:04:08",
       "first_seen_at": "2026-12-16T19:15:02.257173",
-      "last_seen_at": "2026-12-27T19:17:03.448594"
+      "last_seen_at": "2026-12-28T19:17:07.438539"
     },
     {
       "id": 1211265,
@@ -1129,7 +1240,7 @@
       ],
       "posted_at": "2026-12-16T07:03:36",
       "first_seen_at": "2026-12-16T19:15:02.257173",
-      "last_seen_at": "2026-12-27T19:17:03.448594"
+      "last_seen_at": "2026-12-28T19:17:07.438539"
     },
     {
       "id": 1209290,
@@ -1188,7 +1299,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-27T19:25:01.336548"
+      "last_seen_at": "2026-12-28T19:25:10.639556"
     },
     {
       "id": 1209284,
@@ -1240,7 +1351,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-27T19:25:01.336548"
+      "last_seen_at": "2026-12-28T19:25:10.639556"
     },
     {
       "id": 1208637,
@@ -1296,7 +1407,7 @@
       ],
       "posted_at": "2026-12-15T09:01:18",
       "first_seen_at": "2026-12-15T19:08:23.939501",
-      "last_seen_at": "2026-12-27T19:08:56.084738"
+      "last_seen_at": "2026-12-28T19:09:10.995191"
     },
     {
       "id": 1210469,
@@ -1344,7 +1455,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1208633,
@@ -1403,14 +1514,14 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:07:57.292978",
-      "last_seen_at": "2026-12-27T19:07:49.705599"
+      "last_seen_at": "2026-12-28T19:07:52.856869"
     },
     {
       "id": 1206333,
       "title": "化学检验员",
       "company": "哈尔滨威尔焊接有限责任公司",
       "brand": "哈尔滨威尔焊接",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3YxutnyjSIJ2vSRq0pP3Ey.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/VBnvj3E2SEM12tifI3w5x2a.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -1460,7 +1571,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:08:03.421162",
-      "last_seen_at": "2026-12-27T19:10:34.220238"
+      "last_seen_at": "2026-12-28T19:10:48.785883"
     },
     {
       "id": 1203663,
@@ -1510,7 +1621,7 @@
       "skills": [],
       "posted_at": "2026-12-11T02:46:20",
       "first_seen_at": "2026-12-11T14:42:56.506742",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1202166,
@@ -1568,7 +1679,7 @@
       ],
       "posted_at": "2026-12-10T00:00:00",
       "first_seen_at": "2026-12-10T19:59:55.423706",
-      "last_seen_at": "2026-12-27T19:38:44.014100"
+      "last_seen_at": "2026-12-28T19:41:29.440689"
     },
     {
       "id": 1202867,
@@ -1623,7 +1734,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1201919,
@@ -1678,7 +1789,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1201593,
@@ -1734,7 +1845,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:05:55.915689",
-      "last_seen_at": "2026-12-27T19:09:06.882441"
+      "last_seen_at": "2026-12-28T19:09:14.365257"
     },
     {
       "id": 1199389,
@@ -1786,7 +1897,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:32:31.825794",
-      "last_seen_at": "2026-12-27T19:27:16.962358"
+      "last_seen_at": "2026-12-28T19:27:27.601543"
     },
     {
       "id": 1199284,
@@ -1838,7 +1949,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:29:27.392063",
-      "last_seen_at": "2026-12-27T19:24:01.698157"
+      "last_seen_at": "2026-12-28T19:24:19.746168"
     },
     {
       "id": 1199173,
@@ -1887,7 +1998,7 @@
       "skills": [],
       "posted_at": "2026-12-08T05:58:09",
       "first_seen_at": "2026-12-09T19:26:07.784457",
-      "last_seen_at": "2026-12-27T22:18:42.053239"
+      "last_seen_at": "2026-12-28T22:18:48.493603"
     },
     {
       "id": 1197174,
@@ -1937,7 +2048,7 @@
       "skills": [],
       "posted_at": "2026-12-08T02:41:57",
       "first_seen_at": "2026-12-08T19:35:11.683180",
-      "last_seen_at": "2026-12-27T19:25:14.726047"
+      "last_seen_at": "2026-12-28T19:25:24.476159"
     },
     {
       "id": 1197178,
@@ -1987,7 +2098,7 @@
       "skills": [],
       "posted_at": "2026-12-08T02:35:22",
       "first_seen_at": "2026-12-08T19:35:11.683180",
-      "last_seen_at": "2026-12-27T19:25:14.726047"
+      "last_seen_at": "2026-12-28T19:25:24.476159"
     },
     {
       "id": 1196832,
@@ -2038,7 +2149,7 @@
       ],
       "posted_at": "2026-12-08T01:48:42",
       "first_seen_at": "2026-12-08T19:25:52.432639",
-      "last_seen_at": "2026-12-27T20:42:23.605631"
+      "last_seen_at": "2026-12-28T21:10:24.147275"
     },
     {
       "id": 1197272,
@@ -2097,7 +2208,7 @@
       ],
       "posted_at": "2026-12-08T00:58:30",
       "first_seen_at": "2026-12-08T19:41:25.108477",
-      "last_seen_at": "2026-12-27T19:29:27.067783"
+      "last_seen_at": "2026-12-28T19:29:47.393273"
     },
     {
       "id": 1196484,
@@ -2151,7 +2262,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:15.529836",
-      "last_seen_at": "2026-12-27T19:08:47.818152"
+      "last_seen_at": "2026-12-28T19:09:01.566320"
     },
     {
       "id": 1195829,
@@ -2205,14 +2316,14 @@
       "skills": [],
       "posted_at": "2026-12-07T00:32:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1192406,
       "title": "工艺工程师",
       "company": "中国有研",
       "brand": "中国有研",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3wdk2T8IsSk1gWu4c2wJGw.png",
       "company_tags": [
         "soe"
       ],
@@ -2259,7 +2370,7 @@
       ],
       "posted_at": "2026-12-04T05:34:00",
       "first_seen_at": "2026-12-04T19:50:17.705208",
-      "last_seen_at": "2026-12-27T19:02:16.094995"
+      "last_seen_at": "2026-12-28T19:02:33.243238"
     },
     {
       "id": 1186772,
@@ -2318,7 +2429,7 @@
       ],
       "posted_at": "2026-12-03T05:24:22",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1185629,
@@ -2381,7 +2492,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-27T19:22:10.388622"
+      "last_seen_at": "2026-12-28T19:21:40.482309"
     },
     {
       "id": 1183848,
@@ -2434,7 +2545,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:01:53.025444",
-      "last_seen_at": "2026-12-27T19:01:08.574919"
+      "last_seen_at": "2026-12-28T19:01:13.314021"
     },
     {
       "id": 1191094,
@@ -2489,7 +2600,7 @@
       ],
       "posted_at": "2026-12-02T06:46:51",
       "first_seen_at": "2026-12-03T19:19:20.276149",
-      "last_seen_at": "2026-12-27T21:54:54.234349"
+      "last_seen_at": "2026-12-28T22:04:48.404469"
     },
     {
       "id": 1187399,
@@ -2541,7 +2652,7 @@
       ],
       "posted_at": "2026-12-02T06:05:02",
       "first_seen_at": "2026-12-03T17:33:14.541355",
-      "last_seen_at": "2026-12-27T20:44:52.899633"
+      "last_seen_at": "2026-12-28T21:12:56.409886"
     },
     {
       "id": 1187396,
@@ -2593,14 +2704,14 @@
       ],
       "posted_at": "2026-12-02T06:05:02",
       "first_seen_at": "2026-12-03T17:33:14.541355",
-      "last_seen_at": "2026-12-27T20:44:52.899633"
+      "last_seen_at": "2026-12-28T21:12:56.409886"
     },
     {
       "id": 1184960,
       "title": "PCB化学研发工程师",
       "company": "奥士康科技股份有限公司",
       "brand": "奥士康科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/rDS5Z1UpzaI3w98JVQwOi0.png",
       "company_tags": [
         "listed"
       ],
@@ -2704,7 +2815,7 @@
       "skills": [],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1188881,
@@ -2753,7 +2864,7 @@
       "skills": [],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1188620,
@@ -2804,7 +2915,7 @@
       ],
       "posted_at": "2026-12-01T09:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1188618,
@@ -2855,7 +2966,7 @@
       ],
       "posted_at": "2026-12-01T09:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1190048,
@@ -2917,7 +3028,7 @@
       ],
       "posted_at": "2026-12-01T08:15:08",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1186801,
@@ -2971,7 +3082,7 @@
       ],
       "posted_at": "2026-12-01T05:54:22",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1191409,
@@ -3029,7 +3140,7 @@
       ],
       "posted_at": "2026-12-01T05:49:19",
       "first_seen_at": "2026-12-03T19:46:12.129159",
-      "last_seen_at": "2026-12-27T22:18:42.053239"
+      "last_seen_at": "2026-12-28T22:18:48.493603"
     },
     {
       "id": 1186802,
@@ -3085,7 +3196,7 @@
       ],
       "posted_at": "2026-12-01T05:46:46",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1188052,
@@ -3140,7 +3251,7 @@
       ],
       "posted_at": "2026-12-01T01:30:37",
       "first_seen_at": "2026-12-03T17:54:56.820443",
-      "last_seen_at": "2026-12-27T20:42:23.605631"
+      "last_seen_at": "2026-12-28T21:10:24.147275"
     },
     {
       "id": 1183399,
@@ -3194,7 +3305,7 @@
       ],
       "posted_at": "2026-11-30T17:23:58",
       "first_seen_at": "2026-11-30T22:07:04.529819",
-      "last_seen_at": "2026-12-27T20:25:20.028026"
+      "last_seen_at": "2026-12-28T20:52:47.128114"
     },
     {
       "id": 1183376,
@@ -3248,14 +3359,14 @@
       ],
       "posted_at": "2026-11-30T17:23:58",
       "first_seen_at": "2026-11-30T22:06:51.237969",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1183481,
       "title": "2027届-工艺技术研究员（流动化学）-江苏常熟(J25553)",
       "company": "药明康德",
       "brand": "药明康德",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Yma5C2wdMJ42glRJ43dLoUs.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4finwcyIbC54uj5rq2lIeQZ.svg",
       "company_tags": [
         "foreign",
         "listed"
@@ -3309,7 +3420,7 @@
       ],
       "posted_at": "2026-11-30T16:37:51",
       "first_seen_at": "2026-11-30T22:24:13.787161",
-      "last_seen_at": "2026-12-27T22:26:23.780181"
+      "last_seen_at": "2026-12-28T22:26:24.337400"
     },
     {
       "id": 1188263,
@@ -3366,7 +3477,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1183387,
@@ -3418,7 +3529,7 @@
       "skills": [],
       "posted_at": "2026-11-30T13:47:22",
       "first_seen_at": "2026-11-30T22:06:51.237969",
-      "last_seen_at": "2026-12-27T20:07:26.541138"
+      "last_seen_at": "2026-12-28T20:36:50.945740"
     },
     {
       "id": 1182645,
@@ -3524,7 +3635,7 @@
       "skills": [],
       "posted_at": "2026-11-30T11:02:19",
       "first_seen_at": "2026-11-30T22:07:04.529819",
-      "last_seen_at": "2026-12-27T20:25:20.028026"
+      "last_seen_at": "2026-12-28T20:52:47.128114"
     },
     {
       "id": 1183208,
@@ -3581,7 +3692,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T21:39:53.527872",
-      "last_seen_at": "2026-12-27T19:27:16.141115"
+      "last_seen_at": "2026-12-28T19:27:26.793629"
     },
     {
       "id": 1180855,
@@ -3636,7 +3747,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     }
   ]
 }
