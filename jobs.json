@@ -1,7 +1,252 @@
 {
-  "updated": "2026-12-29",
-  "from": "2026-11-30",
+  "updated": "2026-12-30",
+  "from": "2026-12-01",
   "jobs": [
+    {
+      "id": 1229993,
+      "title": "【烨辰】材料研发工程师(J12831)",
+      "company": "上海烨辰新材料有限公司",
+      "brand": "上海烨辰新材料",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cI2l33KDMeu336k7sy6eby.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://bozhon3.zhiye.com/social/detail?jobAdId=24497339-484d-42a6-b35c-83c782782b44",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "化工",
+      "category_l3": "涂料研发",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "化学",
+        "材料类",
+        "无机非金属材料工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士及以上学历，材料，化学等相关专业；无机非金属材料，功能性涂层研究方向优先",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "配方 / 工艺设计 → 制样 → 表征 → 性能验证 → 迭代",
+        "实验室小样到中试 / 产线的参数放大与稳定性控制",
+        "DOE 实验设计与数据统计分析能力"
+      ],
+      "posted_at": "2026-12-29T07:02:09",
+      "first_seen_at": "2026-12-29T19:58:39.829265",
+      "last_seen_at": "2026-12-29T19:59:27.835338"
+    },
+    {
+      "id": 1230449,
+      "title": "生产工艺管培生",
+      "company": "海南逸盛石化有限公司",
+      "brand": "海南逸盛石化",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ni89H2mHiFE2xspXs3O6WFI.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233559487175199449",
+      "status": "open",
+      "cities": [
+        "儋州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "儋州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "化工",
+      "category_l3": "化工工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8500,
+      "salary_max": 15000,
+      "skills": [
+        "化学工程与工艺核心理论",
+        "PTA生产工艺（中温氧化、加氢精制、结晶分离）的反应机理及动力学",
+        "物料衡算与能量衡算能力",
+        "Aspen Plus等流程模拟软件",
+        "工况模拟与瓶颈分析",
+        "PFD/pid图纸",
+        "工艺计算及设备选型配合",
+        "数理统计能力",
+        "Excel",
+        "Python",
+        "千问AI智能软件",
+        "先进过程控制（APC）",
+        "实时优化（RTO）",
+        "控制回路的参数整定与优化",
+        "氧化、精制、干燥等关键工段的现场流程",
+        "跨部门沟通能力",
+        "项目进度管理与成本控制意识",
+        "文档撰写能力",
+        "DCS/SIS系统操作",
+        "异常判断及应急处置能力",
+        "工艺操作规程（SOP）编写或审核",
+        "开停车方案编写或审核",
+        "工艺技术通知单编写或审核",
+        "危险化工工艺的安全管控要求",
+        "HAZOP",
+        "LOPA",
+        "工艺变更（MOC）的风险评估"
+      ],
+      "posted_at": "2026-12-29T06:04:56",
+      "first_seen_at": "2026-12-29T20:45:08.029599",
+      "last_seen_at": "2026-12-29T20:54:44.307659"
+    },
+    {
+      "id": 1230452,
+      "title": "设备管培生",
+      "company": "海南逸盛石化有限公司",
+      "brand": "海南逸盛石化",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ni89H2mHiFE2xspXs3O6WFI.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=233559182249298653",
+      "status": "open",
+      "cities": [
+        "儋州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "儋州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "化工",
+      "category_l3": "化工工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8500,
+      "salary_max": 15000,
+      "skills": [
+        "PTA化工装置（换热器、反应器、管线等）腐蚀问题及防护方案",
+        "特材焊接研究",
+        "电化学腐蚀",
+        "高温氧化腐蚀",
+        "应力腐蚀",
+        "缝隙腐蚀",
+        "点蚀"
+      ],
+      "posted_at": "2026-12-29T06:01:57",
+      "first_seen_at": "2026-12-29T20:45:08.029599",
+      "last_seen_at": "2026-12-29T20:54:31.275548"
+    },
+    {
+      "id": 1229267,
+      "title": "生产管培生（上海-制剂工艺方向）",
+      "company": "华润双鹤药业股份有限公司",
+      "brand": "华润双鹤药业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2pzI1J16yMv0m8tjt2m6VAJ.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233539435482843873",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "化工",
+      "category_l3": "化工工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "制药工程",
+        "药学",
+        "药物制剂"
+      ],
+      "graduation_requirement": "学历：硕士研究生及以上，2027应届毕业生；",
+      "major_requirement": "专业：药物制剂、制药工程、药剂学、药学（制剂方向）等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-28T16:00:00",
+      "first_seen_at": "2026-12-29T19:07:15.261127",
+      "last_seen_at": "2026-12-29T19:09:14.039688"
+    },
     {
       "id": 1227854,
       "title": "参统大学生（生产、化验）",
@@ -61,7 +306,7 @@
       ],
       "posted_at": "2026-12-28T02:28:16",
       "first_seen_at": "2026-12-28T19:49:13.622027",
-      "last_seen_at": "2026-12-28T19:50:07.706919"
+      "last_seen_at": "2026-12-29T19:21:20.036545"
     },
     {
       "id": 1227607,
@@ -111,7 +356,7 @@
       "skills": [],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T19:21:40.482309",
-      "last_seen_at": "2026-12-28T19:22:16.486117"
+      "last_seen_at": "2026-12-29T19:19:48.086202"
     },
     {
       "id": 1226905,
@@ -166,7 +411,7 @@
       "skills": [],
       "posted_at": "2026-12-25T16:00:00",
       "first_seen_at": "2026-12-26T19:15:32.682887",
-      "last_seen_at": "2026-12-28T19:11:15.502735"
+      "last_seen_at": "2026-12-29T19:23:31.338509"
     },
     {
       "id": 1225585,
@@ -225,7 +470,7 @@
       ],
       "posted_at": "2026-12-24T09:45:31",
       "first_seen_at": "2026-12-25T19:19:03.737781",
-      "last_seen_at": "2026-12-28T19:19:08.419286"
+      "last_seen_at": "2026-12-29T19:17:07.697379"
     },
     {
       "id": 1225405,
@@ -281,7 +526,7 @@
       ],
       "posted_at": "2026-12-24T09:45:31",
       "first_seen_at": "2026-12-25T19:06:21.662428",
-      "last_seen_at": "2026-12-28T19:08:18.022101"
+      "last_seen_at": "2026-12-29T19:06:24.085750"
     },
     {
       "id": 1222015,
@@ -333,7 +578,7 @@
       ],
       "posted_at": "2026-12-23T00:47:51",
       "first_seen_at": "2026-12-23T19:24:58.531426",
-      "last_seen_at": "2026-12-28T19:26:57.899257"
+      "last_seen_at": "2026-12-29T19:28:59.137018"
     },
     {
       "id": 1221900,
@@ -385,7 +630,7 @@
       ],
       "posted_at": "2026-12-23T00:47:51",
       "first_seen_at": "2026-12-23T19:21:41.571843",
-      "last_seen_at": "2026-12-28T19:23:44.087372"
+      "last_seen_at": "2026-12-29T19:23:44.599889"
     },
     {
       "id": 1219711,
@@ -440,7 +685,7 @@
       ],
       "posted_at": "2026-12-22T01:09:43",
       "first_seen_at": "2026-12-22T19:05:26.485304",
-      "last_seen_at": "2026-12-28T19:05:36.655489"
+      "last_seen_at": "2026-12-29T19:05:19.218504"
     },
     {
       "id": 1218008,
@@ -503,7 +748,7 @@
       ],
       "posted_at": "2026-12-21T09:23:23",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-28T20:05:13.164560"
+      "last_seen_at": "2026-12-29T19:37:18.192943"
     },
     {
       "id": 1217700,
@@ -561,7 +806,7 @@
       ],
       "posted_at": "2026-12-21T09:00:00",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-28T19:23:44.087372"
+      "last_seen_at": "2026-12-29T19:23:44.599889"
     },
     {
       "id": 1217864,
@@ -620,7 +865,7 @@
       ],
       "posted_at": "2026-12-21T07:42:59",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-28T19:29:32.070750"
+      "last_seen_at": "2026-12-29T19:33:31.748073"
     },
     {
       "id": 1217740,
@@ -678,7 +923,7 @@
       ],
       "posted_at": "2026-12-21T07:32:20",
       "first_seen_at": "2026-12-21T19:23:23.558929",
-      "last_seen_at": "2026-12-28T19:25:24.476159"
+      "last_seen_at": "2026-12-29T19:27:24.639996"
     },
     {
       "id": 1217333,
@@ -739,7 +984,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:54.699306",
-      "last_seen_at": "2026-12-28T19:09:10.995191"
+      "last_seen_at": "2026-12-29T19:07:11.874680"
     },
     {
       "id": 1216592,
@@ -795,7 +1040,7 @@
       ],
       "posted_at": "2026-12-18T09:02:11",
       "first_seen_at": "2026-12-18T21:28:42.841111",
-      "last_seen_at": "2026-12-28T21:41:02.476128"
+      "last_seen_at": "2026-12-29T21:47:01.306241"
     },
     {
       "id": 1216531,
@@ -851,7 +1096,7 @@
       ],
       "posted_at": "2026-12-18T09:02:11",
       "first_seen_at": "2026-12-18T21:22:36.918031",
-      "last_seen_at": "2026-12-28T21:32:23.431289"
+      "last_seen_at": "2026-12-29T21:28:37.102959"
     },
     {
       "id": 1215333,
@@ -918,7 +1163,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-28T19:21:40.482309"
+      "last_seen_at": "2026-12-29T19:19:48.086202"
     },
     {
       "id": 1214045,
@@ -972,7 +1217,7 @@
       ],
       "posted_at": "2026-12-17T06:31:57",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1213164,
@@ -1022,7 +1267,7 @@
       ],
       "posted_at": "2026-12-17T03:01:11",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-28T19:08:18.022101"
+      "last_seen_at": "2026-12-29T19:06:24.085750"
     },
     {
       "id": 1213173,
@@ -1068,7 +1313,7 @@
       ],
       "posted_at": "2026-12-17T00:36:53",
       "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-28T19:08:18.022101"
+      "last_seen_at": "2026-12-29T19:06:24.085750"
     },
     {
       "id": 1213430,
@@ -1124,7 +1369,7 @@
       "skills": [],
       "posted_at": "2026-12-16T22:50:23.857000",
       "first_seen_at": "2026-12-17T19:16:10.024398",
-      "last_seen_at": "2026-12-28T19:22:27.911712"
+      "last_seen_at": "2026-12-29T19:15:12.424227"
     },
     {
       "id": 1211267,
@@ -1177,7 +1422,7 @@
       ],
       "posted_at": "2026-12-16T07:04:08",
       "first_seen_at": "2026-12-16T19:15:02.257173",
-      "last_seen_at": "2026-12-28T19:17:07.438539"
+      "last_seen_at": "2026-12-29T19:13:53.281895"
     },
     {
       "id": 1211265,
@@ -1240,7 +1485,7 @@
       ],
       "posted_at": "2026-12-16T07:03:36",
       "first_seen_at": "2026-12-16T19:15:02.257173",
-      "last_seen_at": "2026-12-28T19:17:07.438539"
+      "last_seen_at": "2026-12-29T19:13:53.281895"
     },
     {
       "id": 1209290,
@@ -1299,7 +1544,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-28T19:25:10.639556"
+      "last_seen_at": "2026-12-29T19:27:09.987734"
     },
     {
       "id": 1209284,
@@ -1351,7 +1596,7 @@
       ],
       "posted_at": "2026-12-15T10:00:00",
       "first_seen_at": "2026-12-15T19:24:46.141030",
-      "last_seen_at": "2026-12-28T19:25:10.639556"
+      "last_seen_at": "2026-12-29T19:27:09.987734"
     },
     {
       "id": 1208637,
@@ -1407,7 +1652,7 @@
       ],
       "posted_at": "2026-12-15T09:01:18",
       "first_seen_at": "2026-12-15T19:08:23.939501",
-      "last_seen_at": "2026-12-28T19:09:10.995191"
+      "last_seen_at": "2026-12-29T19:07:11.874680"
     },
     {
       "id": 1210469,
@@ -1455,7 +1700,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1208633,
@@ -1514,7 +1759,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:07:57.292978",
-      "last_seen_at": "2026-12-28T19:07:52.856869"
+      "last_seen_at": "2026-12-29T19:06:06.978683"
     },
     {
       "id": 1206333,
@@ -1571,7 +1816,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:08:03.421162",
-      "last_seen_at": "2026-12-28T19:10:48.785883"
+      "last_seen_at": "2026-12-29T19:08:04.638372"
     },
     {
       "id": 1203663,
@@ -1621,7 +1866,7 @@
       "skills": [],
       "posted_at": "2026-12-11T02:46:20",
       "first_seen_at": "2026-12-11T14:42:56.506742",
-      "last_seen_at": "2026-12-28T20:36:50.945740"
+      "last_seen_at": "2026-12-29T20:15:30.239180"
     },
     {
       "id": 1202166,
@@ -1679,7 +1924,7 @@
       ],
       "posted_at": "2026-12-10T00:00:00",
       "first_seen_at": "2026-12-10T19:59:55.423706",
-      "last_seen_at": "2026-12-28T19:41:29.440689"
+      "last_seen_at": "2026-12-29T20:01:20.708468"
     },
     {
       "id": 1202867,
@@ -1734,7 +1979,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1201919,
@@ -1789,7 +2034,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-28T19:21:40.482309"
+      "last_seen_at": "2026-12-29T19:19:48.086202"
     },
     {
       "id": 1201593,
@@ -1845,7 +2090,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:05:55.915689",
-      "last_seen_at": "2026-12-28T19:09:14.365257"
+      "last_seen_at": "2026-12-29T19:07:27.371597"
     },
     {
       "id": 1199389,
@@ -1897,7 +2142,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:32:31.825794",
-      "last_seen_at": "2026-12-28T19:27:27.601543"
+      "last_seen_at": "2026-12-29T19:31:24.849467"
     },
     {
       "id": 1199284,
@@ -1949,7 +2194,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:29:27.392063",
-      "last_seen_at": "2026-12-28T19:24:19.746168"
+      "last_seen_at": "2026-12-29T19:24:15.804425"
     },
     {
       "id": 1199173,
@@ -1998,7 +2243,7 @@
       "skills": [],
       "posted_at": "2026-12-08T05:58:09",
       "first_seen_at": "2026-12-09T19:26:07.784457",
-      "last_seen_at": "2026-12-28T22:18:48.493603"
+      "last_seen_at": "2026-12-29T22:22:23.694493"
     },
     {
       "id": 1197174,
@@ -2048,7 +2293,7 @@
       "skills": [],
       "posted_at": "2026-12-08T02:41:57",
       "first_seen_at": "2026-12-08T19:35:11.683180",
-      "last_seen_at": "2026-12-28T19:25:24.476159"
+      "last_seen_at": "2026-12-29T19:27:24.639996"
     },
     {
       "id": 1197178,
@@ -2098,7 +2343,7 @@
       "skills": [],
       "posted_at": "2026-12-08T02:35:22",
       "first_seen_at": "2026-12-08T19:35:11.683180",
-      "last_seen_at": "2026-12-28T19:25:24.476159"
+      "last_seen_at": "2026-12-29T19:27:24.639996"
     },
     {
       "id": 1196832,
@@ -2149,7 +2394,7 @@
       ],
       "posted_at": "2026-12-08T01:48:42",
       "first_seen_at": "2026-12-08T19:25:52.432639",
-      "last_seen_at": "2026-12-28T21:10:24.147275"
+      "last_seen_at": "2026-12-29T21:00:24.221365"
     },
     {
       "id": 1197272,
@@ -2208,7 +2453,7 @@
       ],
       "posted_at": "2026-12-08T00:58:30",
       "first_seen_at": "2026-12-08T19:41:25.108477",
-      "last_seen_at": "2026-12-28T19:29:47.393273"
+      "last_seen_at": "2026-12-29T19:33:47.535502"
     },
     {
       "id": 1196484,
@@ -2262,7 +2507,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:08:15.529836",
-      "last_seen_at": "2026-12-28T19:09:01.566320"
+      "last_seen_at": "2026-12-29T19:07:04.481543"
     },
     {
       "id": 1195829,
@@ -2316,7 +2561,7 @@
       "skills": [],
       "posted_at": "2026-12-07T00:32:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1192406,
@@ -2370,7 +2615,7 @@
       ],
       "posted_at": "2026-12-04T05:34:00",
       "first_seen_at": "2026-12-04T19:50:17.705208",
-      "last_seen_at": "2026-12-28T19:02:33.243238"
+      "last_seen_at": "2026-12-29T19:52:24.934799"
     },
     {
       "id": 1186772,
@@ -2429,7 +2674,7 @@
       ],
       "posted_at": "2026-12-03T05:24:22",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-28T20:36:50.945740"
+      "last_seen_at": "2026-12-29T20:15:30.239180"
     },
     {
       "id": 1185629,
@@ -2492,7 +2737,7 @@
       ],
       "posted_at": "2026-12-03T03:11:11",
       "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-28T19:21:40.482309"
+      "last_seen_at": "2026-12-29T19:19:48.086202"
     },
     {
       "id": 1183848,
@@ -2545,7 +2790,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:01:53.025444",
-      "last_seen_at": "2026-12-28T19:01:13.314021"
+      "last_seen_at": "2026-12-29T19:01:11.453281"
     },
     {
       "id": 1191094,
@@ -2600,7 +2845,7 @@
       ],
       "posted_at": "2026-12-02T06:46:51",
       "first_seen_at": "2026-12-03T19:19:20.276149",
-      "last_seen_at": "2026-12-28T22:04:48.404469"
+      "last_seen_at": "2026-12-29T22:09:03.697079"
     },
     {
       "id": 1187399,
@@ -2652,7 +2897,7 @@
       ],
       "posted_at": "2026-12-02T06:05:02",
       "first_seen_at": "2026-12-03T17:33:14.541355",
-      "last_seen_at": "2026-12-28T21:12:56.409886"
+      "last_seen_at": "2026-12-29T21:04:51.629722"
     },
     {
       "id": 1187396,
@@ -2704,7 +2949,7 @@
       ],
       "posted_at": "2026-12-02T06:05:02",
       "first_seen_at": "2026-12-03T17:33:14.541355",
-      "last_seen_at": "2026-12-28T21:12:56.409886"
+      "last_seen_at": "2026-12-29T21:04:51.629722"
     },
     {
       "id": 1184960,
@@ -2815,7 +3060,7 @@
       "skills": [],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1188881,
@@ -2864,7 +3109,7 @@
       "skills": [],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1188620,
@@ -2915,7 +3160,7 @@
       ],
       "posted_at": "2026-12-01T09:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1188618,
@@ -2966,7 +3211,7 @@
       ],
       "posted_at": "2026-12-01T09:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T20:45:08.029599"
     },
     {
       "id": 1190048,
@@ -3028,7 +3273,7 @@
       ],
       "posted_at": "2026-12-01T08:15:08",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-28T21:38:22.785189"
+      "last_seen_at": "2026-12-29T21:40:23.723357"
     },
     {
       "id": 1186801,
@@ -3082,7 +3327,7 @@
       ],
       "posted_at": "2026-12-01T05:54:22",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-28T20:36:50.945740"
+      "last_seen_at": "2026-12-29T20:15:30.239180"
     },
     {
       "id": 1191409,
@@ -3140,7 +3385,7 @@
       ],
       "posted_at": "2026-12-01T05:49:19",
       "first_seen_at": "2026-12-03T19:46:12.129159",
-      "last_seen_at": "2026-12-28T22:18:48.493603"
+      "last_seen_at": "2026-12-29T22:22:23.694493"
     },
     {
       "id": 1186802,
@@ -3196,7 +3441,7 @@
       ],
       "posted_at": "2026-12-01T05:46:46",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-28T20:36:50.945740"
+      "last_seen_at": "2026-12-29T20:15:30.239180"
     },
     {
       "id": 1188052,
@@ -3251,503 +3496,7 @@
       ],
       "posted_at": "2026-12-01T01:30:37",
       "first_seen_at": "2026-12-03T17:54:56.820443",
-      "last_seen_at": "2026-12-28T21:10:24.147275"
-    },
-    {
-      "id": 1183399,
-      "title": "核理化院-有机化学研制岗(J31648)",
-      "company": "核工业理化工程研究院",
-      "brand": "核工业理化工程研究院",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=fb4bc923-e780-4281-83d6-26b679b7ff1f",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "化工",
-      "category_l3": "化工工程师",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "化工与制药类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "化工专业，博士及以上学历",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "办公软件"
-      ],
-      "posted_at": "2026-11-30T17:23:58",
-      "first_seen_at": "2026-11-30T22:07:04.529819",
-      "last_seen_at": "2026-12-28T20:52:47.128114"
-    },
-    {
-      "id": 1183376,
-      "title": "核理化院-有机化学研制岗(J31648)",
-      "company": "核工业理化工程研究院",
-      "brand": "核工业理化工程研究院",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=fb4bc923-e780-4281-83d6-26b679b7ff1f",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "化工",
-      "category_l3": "化工工程师",
-      "education_min": "phd",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "化工与制药类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "化工专业，博士及以上学历；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "办公软件"
-      ],
-      "posted_at": "2026-11-30T17:23:58",
-      "first_seen_at": "2026-11-30T22:06:51.237969",
-      "last_seen_at": "2026-12-28T20:36:50.945740"
-    },
-    {
-      "id": 1183481,
-      "title": "2027届-工艺技术研究员（流动化学）-江苏常熟(J25553)",
-      "company": "药明康德",
-      "brand": "药明康德",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4finwcyIbC54uj5rq2lIeQZ.svg",
-      "company_tags": [
-        "foreign",
-        "listed"
-      ],
-      "url": "https://wuxiapptec.zhiye.com/campus/detail?jobAdId=137ad2ec-e9f3-4d0c-b04f-f2ddcd87f32f",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "化工",
-      "category_l3": "化工工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "应用化学",
-        "化学工程与工艺",
-        "制药工程",
-        "药物化学"
-      ],
-      "graduation_requirement": "2027届-工艺技术研究员（流动化学）-江苏常熟(J25553)",
-      "major_requirement": "安全科学与工程（化学方向）、有机化学、化学工程、制药工程、应用化学、化学工程及工艺、精细化工有机化学、金属有机化学，药物化学及相关专业，精通各类有机合成反应。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "各类有机合成反应",
-        "英语四级",
-        "word，excel等办公软件"
-      ],
-      "posted_at": "2026-11-30T16:37:51",
-      "first_seen_at": "2026-11-30T22:24:13.787161",
-      "last_seen_at": "2026-12-28T22:26:24.337400"
-    },
-    {
-      "id": 1188263,
-      "title": "化工技术员",
-      "company": "开滦（集团）有限责任公司",
-      "brand": "开滦",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229478231328165882",
-      "status": "open",
-      "cities": [
-        "唐山"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "唐山"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "化工",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "工学",
-        "材料科学与工程",
-        "高分子材料与工程"
-      ],
-      "graduation_requirement": "【专业要求】材料科学与工程（高分子方向）、化学工程与技术专业；2027年应届生。",
-      "major_requirement": "材料科学与工程（高分子方向）、化学工程与技术专业；2027年应届生。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "经验不限",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-30T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
-    },
-    {
-      "id": 1183387,
-      "title": "核理化院-有机合成岗(J31638)",
-      "company": "核工业理化工程研究院",
-      "brand": "核工业理化工程研究院",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=6c60b2df-8b40-4f3d-b739-3dbcab7f8d4a",
-      "status": "open",
-      "cities": [
-        "天津"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "化工",
-      "category_l3": "化工工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "化学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "有机化学专业，硕士及以上学历",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-30T13:47:22",
-      "first_seen_at": "2026-11-30T22:06:51.237969",
-      "last_seen_at": "2026-12-28T20:36:50.945740"
-    },
-    {
-      "id": 1182645,
-      "title": "湿法新工艺开发工程师(广州优美)",
-      "company": "优湃能源科技（广州）有限公司",
-      "brand": "优湃能源科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2IpojLAOE7ubcV9K2SqqBa.png",
-      "company_tags": [],
-      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9562847&jobid=173573112",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "化工",
-      "category_l3": "化工工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "材料类",
-        "冶金工程",
-        "化工与制药类"
-      ],
-      "graduation_requirement": "在校生/应届生",
-      "major_requirement": "冶金、化工、材料等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生/应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 12000,
-      "skills": [],
-      "posted_at": "2026-11-30T11:12:42",
-      "first_seen_at": "2026-11-30T21:04:48.979024",
-      "last_seen_at": "2026-12-22T19:51:01.142512"
-    },
-    {
-      "id": 1183415,
-      "title": "堆工所-水环境腐蚀研究岗（2027）(J31632)",
-      "company": "中国原子能科学研究院反应堆工程技术研究所",
-      "brand": "中国原子能科学研究院反应堆工程技术研究所",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=c9f47f4b-1bbc-4621-b801-765cd9069a40",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "化工",
-      "category_l3": "化工工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "材料类",
-        "材料科学与工程"
-      ],
-      "graduation_requirement": "堆工所-水环境腐蚀研究岗（2027）(J31632)",
-      "major_requirement": "专业要求：材料类、材料科学与工程类、核科学与技术类专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-30T11:02:19",
-      "first_seen_at": "2026-11-30T22:07:04.529819",
-      "last_seen_at": "2026-12-28T20:52:47.128114"
-    },
-    {
-      "id": 1183208,
-      "title": "工艺工程师",
-      "company": "河北普兴电子科技股份有限公司",
-      "brand": "河北普兴电子科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/t8Pjh2d6wSSbK5SS2npjoF.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229337150796070940",
-      "status": "open",
-      "cities": [
-        "石家庄"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "石家庄"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "化工",
-      "category_l3": "化工工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "材料物理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科及以上学历，半导体材料、微电子学、材料物理相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "材料物理、半导体材料方面扎实的理论基础",
-        "半导体制造工艺",
-        "材料性能测试方法和仪器",
-        "数据汇总分析能力"
-      ],
-      "posted_at": "2026-11-30T00:00:00",
-      "first_seen_at": "2026-11-30T21:39:53.527872",
-      "last_seen_at": "2026-12-28T19:27:26.793629"
-    },
-    {
-      "id": 1180855,
-      "title": "储备研发工程师",
-      "company": "南宁产投铝基新材料集团有限责任公司",
-      "brand": "南宁产投铝基新材料集团",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229328751551315977",
-      "status": "open",
-      "cities": [
-        "南宁"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广西",
-          "city": "南宁"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "化工",
-      "category_l3": "化工工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "材料科学与工程",
-        "冶金工程",
-        "金属材料工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "研究生及以上学历，材料科学与工程、金属材料、冶金工程类相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 8000,
-      "salary_max": 12000,
-      "skills": [
-        "金属材料成型工艺设计",
-        "产品研发流程",
-        "新技术应用"
-      ],
-      "posted_at": "2026-11-30T00:00:00",
-      "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-28T20:58:36.149212"
+      "last_seen_at": "2026-12-29T21:00:24.221365"
     }
   ]
 }
