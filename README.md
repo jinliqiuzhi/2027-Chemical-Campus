@@ -1,8 +1,8 @@
 # 2027 化工校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的化工方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **63** 个，每天自动更新。
+最近 30 天企业官网新发布的化工方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **59** 个，每天自动更新。
 
-最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>63</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/chemicals.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_chemical_campus">锦鲤求职 · 化工校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>59</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/chemicals.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_chemical_campus">锦鲤求职 · 化工校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/chemicals.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_chemical_campus">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [化工工程师](#化工工程师)（43）
-- [实验室技术员](#实验室技术员)（17）
+- [化工工程师](#化工工程师)（38）
+- [实验室技术员](#实验室技术员)（18）
 - [涂料研发](#涂料研发)（1）
 - [其他](#其他)（2）
 
@@ -39,6 +39,11 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **蜀道集团人力资源管理信息系统** | **[化工工艺员](https://jinliqiuzhi.com/jobs/1231828.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 成都 | 2026-12-30 | — |
+| **中国电建** | **[氢能工艺岗(J10592)](https://jinliqiuzhi.com/jobs/1231520.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-29 | — |
+| ↳ | **[氢能工艺岗(J10592)](https://jinliqiuzhi.com/jobs/1231431.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-29 | — |
+| ↳ | **[氢能管道岗(J10593)](https://jinliqiuzhi.com/jobs/1231521.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-29 | — |
+| ↳ | **[氢能管道岗(J10593)](https://jinliqiuzhi.com/jobs/1231432.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-29 | — |
 | **海南逸盛石化** | **[生产工艺管培生](https://jinliqiuzhi.com/jobs/1230449.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 儋州 | 2026-12-29 | — |
 | ↳ | **[设备管培生](https://jinliqiuzhi.com/jobs/1230452.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 儋州 | 2026-12-29 | — |
 | **华润双鹤药业** | **[生产管培生（上海-制剂工艺方向）](https://jinliqiuzhi.com/jobs/1229267.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-29 | — |
@@ -56,7 +61,6 @@
 | **中国中材海外科技发展** | **[水泥工艺助理(巴西）](https://jinliqiuzhi.com/jobs/1213173.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-17 | — |
 | **宜宾人才发展集团** | **[校招-四川省宜宾普拉斯包装材料有限公司-工艺技术A000IR](https://jinliqiuzhi.com/jobs/1209290.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 宜宾 | 2026-12-15 | — |
 | ↳ | **[校招-江安普拉斯公司-材料研发A000IW](https://jinliqiuzhi.com/jobs/1209284.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 宜宾 | 2026-12-15 | — |
-| **中核辐照科技** | **[中核辐照-研发岗(J31715)](https://jinliqiuzhi.com/jobs/1203663.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 广州 | 2026-12-11 | — |
 | **斯凯孚** | **[润滑研究工程师 - 技术中心](https://jinliqiuzhi.com/jobs/1202166.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-10 | — |
 | **山东新华设计工程** | **[工程设计岗](https://jinliqiuzhi.com/jobs/1202867.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 淄博、青岛 | 2026-12-10 | — |
 | **中建安装集团** | **[工程设计岗（工艺设计）——工程设计研究院](https://jinliqiuzhi.com/jobs/1201919.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南京 | 2026-12-10 | — |
@@ -73,20 +77,12 @@
 | **中煤科工集团沈阳设计研究院** | **[绿色矿山设计师（材料、环境专业）](https://jinliqiuzhi.com/jobs/1185629.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 沈阳 | 2026-12-03 | — |
 | **海南奥克化学** | **[研发技术岗](https://jinliqiuzhi.com/jobs/1183848.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 儋州 | 2026-12-03 | — |
 | **奥士康科技** | **[PCB化学研发工程师](https://jinliqiuzhi.com/jobs/1184960.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 肇庆 | 2026-12-02 | — |
-| **中国化工集团曙光橡胶工业研究设计院** | **[橡胶研发岗](https://jinliqiuzhi.com/jobs/1188882.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 桂林 | 2026-12-02 | — |
-| ↳ | **[产品与基础研发工程师](https://jinliqiuzhi.com/jobs/1188881.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 桂林 | 2026-12-02 | — |
-| **合肥国轩电池材料** | **[正极材料研发](https://jinliqiuzhi.com/jobs/1188620.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 合肥 | 2026-12-01 | — |
-| ↳ | **[负极材料研发](https://jinliqiuzhi.com/jobs/1188618.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 合肥 | 2026-12-01 | — |
-| **零跑汽车** | **[校招-电芯材料开发工程师(J18023)](https://jinliqiuzhi.com/jobs/1190048.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-01 | — |
-| **中核新科科技** | **[中核新科-化工纯化工程师(J31656)](https://jinliqiuzhi.com/jobs/1186801.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 天津 | 2026-12-01 | — |
-| **泰和新材** | **[研发工程师（复合材料方向）(J10952)](https://jinliqiuzhi.com/jobs/1191409.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 烟台 | 2026-12-01 | — |
-| **中核新科科技** | **[中核新科-化学转化工程师(J31655)](https://jinliqiuzhi.com/jobs/1186802.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 天津 | 2026-12-01 | — |
-| **国轩高科** | **[【锰铁锂】正极材料研发工程师-国际工程研究院(J15958)](https://jinliqiuzhi.com/jobs/1188052.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%8C%96%E5%B7%A5%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 合肥 | 2026-12-01 | — |
 
 ## 实验室技术员
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **蜀道集团人力资源管理信息系统** | **[化验分析工](https://jinliqiuzhi.com/jobs/1231829.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98)** | 成都 | 2026-12-30 | — |
 | **桐昆股份** | **[参统大学生（生产、化验）](https://jinliqiuzhi.com/jobs/1227854.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98)** | 阿克苏 | 2026-12-28 | — |
 | **国核示范电站** | **[化学分析岗](https://jinliqiuzhi.com/jobs/1222015.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98)** | 威海 | 2026-12-23 | — |
 | ↳ | **[化学分析岗](https://jinliqiuzhi.com/jobs/1221900.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_chemical_campus&utm_content=%E5%AE%9E%E9%AA%8C%E5%AE%A4%E6%8A%80%E6%9C%AF%E5%91%98)** | 威海 | 2026-12-23 | — |
